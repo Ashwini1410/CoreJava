@@ -3,7 +3,7 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 public class Stream_ex1 {
-
+    public String xyz ="Hello World Ex1" ;
     public void ST_eg1()
     {
         //Using a stream to filter and process elements.
