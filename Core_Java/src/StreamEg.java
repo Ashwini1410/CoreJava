@@ -4,6 +4,7 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 public class StreamEg {
+    public String xyz ="Hello World";
     record Employee(String name , String department,double Salary){}
     public static void FindEarning()    {
 
